@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>website Saya</title>
+
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .menu-barr{
+            background : #007bff;
+            text-align: center;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+
+        }
+        .Judul{
+            color: white;
+            font-size:20px;
+            font-weight:bold;
+            text-align: left;
+            line-height:1,3;
+
+        }
+        .menu-barr ul{
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            list-style: none;
+            margin-left: auto;
+
+        }
+
+        .menu-barr ul li{
+            width: 150px;
+            margin: 10px;
+            padding: 15px;
+
+        }
+        .menu-barr ul li a{
+            text-decoration: none;
+            color: white;
+            display: block;
+
+        }
+
+        .menu-barr ul li:hover,
+        .menu-barr ul li.active {
+            background: #0056b3;
+            border-radius: 5px;
+
+        }
+    
+            
+        </style>
+    
+
+    </head>
+
+
+    <body>
+
+   <script>
+function bukaHalaman(nama, tombol) {
+
+    ['home', 'modul', 'uji', 'evaluasi'].forEach(function(id) {
+        let halaman = document.getElementById(id);
+
+        if (halaman) {
+            halaman.style.display = 'none';
+        }
+    });
+
+    let halamanDipilih = document.getElementById(nama);
+
+    if (halamanDipilih) {
+        halamanDipilih.style.display = 'block';
+    }
+
+}
+</script>
+
+        <!-- BAGIAN HOME -->
+
+        <div class="menu-barr">
+
+            <div class="Judul">
+                MEDIA BELAJR DIGITAL
+
+            </div>
+
+
+        <!--menu-menu-->
+    <ul>
+
+    <li class="active">
+        <a href="#" onclick="bukaHalaman('home', this)"><b>Home</b></a>
+    </li>
+
+    <li>
+        <a href="#" onclick="bukaHalaman('modul', this)"><b>Modul Ajar</b></a>
+    </li>
+
+    <li>
+        <a href="#" onclick="bukaHalaman('uji', this)"><b>Uji Mandiri</b></a>
+    </li>
+
+</ul>
+
+</div>
+
+     
+<!-- BAGIAN HOME -->
+
+<div id="home" style="position:relative;">
+
+    <img src="HOME.png"
+    alt="Halaman Home"
+    style="width:100%;display:block;">
+
+    <!-- TOMBOL MODUL AJAR -->
+    <a href="#" 
+    onclick="bukaHalaman('modul', this); return false;"
+    style="
+        position:absolute;
+        top:31.8%;
+        left:5.2%;
+        width:89.5%;
+        height:11.5%;
+        cursor:pointer;
+    ">
+    </a>
+
+    <!-- TOMBOL UJI MANDIRI -->
+    <a href="#"
+    onclick="bukaHalaman('uji', this); return false;"
+    style="
+        position:absolute;
+        top:44.6%;
+        left:5.2%;
+        width:89.5%;
+        height:11.2%;
+        cursor:pointer;
+    ">
+    </a>
+
+</div>
+
+
+   <!-- HALAMAN MODUL AJAR -->
+
+<div id="modul" style="display:none; padding:30px">
+
+    <img src="MATERI_page-0001.jpg" style="width:100%;">
+
+    <img src="MATERI_page-0002.jpg" style="width:100%;">
+
+    <img src="MATERI_page-0003.jpg" style="width:100%;">
+
+    <img src="MATERI_page-0004.jpg" style="width:100%;">
+
+</div>
+
+ <!-- UJI MANDIRI -->
+
+<div id="uji" style="display:none; padding:30px;">
+
+    <h2 style="color:#007bff; margin-bottom:10px;">
+        UJI MANDIRI
+    </h2>
+
+    <p style="margin-bottom:25px; color:#555;">
+        Berlatih lewat game Wordwall: <b>Game Matematika — Bilangan Bulat</b>. Baca petunjuk di layar game, jawab dengan teliti, lalu cek lagi rangkuman pada Modul Ajar bila ada soal yang belum jelas.
+    </p>
+
+    <div style="
+        display:flex;
+        align-items:center;
+        gap:30px;
+        flex-wrap:wrap;
+        background:white;
+        padding:20px;
+        border-radius:12px;
+    ">
+
+        <!-- GAMBAR DI SEBELAH KIRI -->
+        <img src="WORDWALL1.jpg"
+        style="width:50%; max-width:500px; border-radius:10px;">
+
+        <!-- TULISAN DI SEBELAH KANAN -->
+        <div style="flex:1; min-width:200px;">
+
+            <h2 style="color:#333; margin-bottom:15px;">
+                Game Matematika Bilangan Bulat
+            </h2>
+
+            <p style="color:#555; line-height:1.7; margin-bottom:20px;">
+                Ayo tingkatkan kemampuanmu dalam memahami
+                bilangan bulat melalui permainan yang menarik
+                dan menyenangkan.
+            </p>
+
+            <a href="https://wordwall.net/resource/5210810/matek/game-matematika-bilangan-bulat"
+            target="_blank"
+            style="
+                display:inline-block;
+                background:#007bff;
+                color:white;
+                padding:15px 25px;
+                text-decoration:none;
+                border-radius:8px;
+            ">
+                MULAI GAME
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
